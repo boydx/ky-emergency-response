@@ -152,3 +152,38 @@ section a:hover {
   margin-top: 0;
   /* margin-top: 1rem; */
 }
+
+body.split-bg .reveal .backgrounds .slide-background.present {
+  background-image: linear-gradient(rgba(32,35,36,0.9), rgba(32,35,36,0.9)), url('https://www.trimarc.org/images/milestone/CCTV_06_275_0788.jpg') !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+body.split-bg .reveal .backgrounds .slide-background.present .slide-background-content {
+  left: 50% !important;
+  width: 50% !important;
+}
+
+.reveal section.split-slide {
+  display: flex !important;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+  text-align: left;
+}
+
+.reveal section.split-slide .split-content {
+  width: 50%;
+  padding-right: 1.5em;
+  box-sizing: border-box;
+}
+
+.reveal section.split-slide .split-content h3 {
+  text-align: left;
+  margin-bottom: 0.5em;
+}
+
+.reveal section.split-slide .split-content ul {
+  display: block;
+  margin-left: 1em;
+}
